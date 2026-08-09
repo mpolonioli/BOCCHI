@@ -12,6 +12,7 @@ public static class ZoneServiceCollectionExtensions
         services.AddSingleton<PotCycleSyncService>();
         services.AddSingleton<YesAlreadyPause>();
         services.AddSingleton<AutoRevive>();
+        services.AddSingleton<ISubMapResolver, SubMapResolver>();
         return services;
     }
 

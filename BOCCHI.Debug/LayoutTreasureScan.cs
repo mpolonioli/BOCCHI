@@ -38,7 +38,7 @@ public static class LayoutTreasureScan
         {
             Transform* transform = instance->GetTransformImpl();
             Vector3 position = transform->Translation;
-            if (position.Y <= -10f && authored.Count == 0)
+            if (!TreasureLayout.IsInPlayableZone(position) && authored.Count == 0)
             {
                 continue;
             }
